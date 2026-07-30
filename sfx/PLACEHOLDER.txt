@@ -1,0 +1,1 @@
+Place SFX files here (whoosh.wav, etc.) — see config.py for expected filenames

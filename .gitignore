@@ -1,0 +1,40 @@
+# === SECRETS — NEVER COMMIT ===
+secrets/
+cookies/
+client_secret*.json
+client_secrets*.json
+token*.json
+telegram_config.json
+telegram.json
+ig_cookies*.json
+*_WORKING.json
+youtube_state.json
+
+# === Runtime state ===
+state/
+work/
+*.mp4
+*.jpg
+*.png
+*.webp
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+
+# === Backups ===
+backup_*/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
